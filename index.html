@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Dairy - Pure and Natural Milk</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hero-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-section">
+                <div class="shield-icon">
+                    <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 10 L20 25 L20 60 Q20 90 50 110 Q80 90 80 60 L80 25 Z" fill="white" stroke="#4A90E2" stroke-width="2"/>
+                        <circle cx="50" cy="45" r="12" fill="#4A90E2"/>
+                        <path d="M50 35 Q45 40 50 45 Q55 40 50 35" stroke="#4A90E2" stroke-width="2" fill="none"/>
+                        <circle cx="50" cy="70" r="10" fill="#4A90E2"/>
+                        <path d="M50 62 Q46 67 50 70 Q54 67 50 62" stroke="#4A90E2" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+                <div class="company-name">
+                    <span class="main-name">Daily Dairy</span>
+                    <span class="subtitle">Farmers cooperative society</span>
+                </div>
+            </div>
+            <button class="signup-btn">Signup</button>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Headline with decorative elements -->
+            <div class="headline-container">
+                <div class="splash-left"></div>
+                <h1 class="main-headline">Pure and Natural Milk</h1>
+                <div class="splash-right"></div>
+            </div>
+
+            <!-- Milk Bottle and Arrows -->
+            <div class="bottle-section">
+                <!-- Left Arrow and Text -->
+                <div class="arrow-left-container">
+                    <svg class="arrow-left" viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <filter id="rough">
+                                <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" result="noise"/>
+                                <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5"/>
+                            </filter>
+                        </defs>
+                        <path d="M88 30 Q76 14 66 22 Q56 30 46 18 Q36 6 20 12" stroke="#FF6B35" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)"/>
+                        <path d="M17 10 L20 12 L17 14" stroke="#FF6B35" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)"/>
+                    </svg>
+                    <p class="arrow-text left-text">Complete Source of Nutrition</p>
+                </div>
+
+                <!-- Milk Bottle -->
+                <div class="bottle-container">
+                    <div class="bottle-image-wrapper">
+                        <img src="b.png" alt="Daily Dairy Milk Bottle" class="bottle-image">
+                        <div class="bottle-glow"></div>
+                    </div>
+                </div>
+
+                <!-- Right Arrow and Text -->
+                <div class="arrow-right-container">
+                    <svg class="arrow-right" viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <filter id="rough2">
+                                <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" result="noise"/>
+                                <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5"/>
+                            </filter>
+                        </defs>
+                        <path d="M12 30 Q24 14 34 22 Q44 30 54 18 Q64 6 80 12" stroke="#FF6B35" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough2)"/>
+                        <path d="M83 10 L80 12 L83 14" stroke="#FF6B35" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough2)"/>
+                    </svg>
+                    <p class="arrow-text right-text">Antibiotics free and low somatic cell count</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2>Join Daily Dairy</h2>
+                <p>Sign up to get fresh milk delivered to your doorstep</p>
+            </div>
+            <form id="signupForm" class="signup-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <input type="tel" id="mobile" name="mobile" placeholder="Enter your mobile number" required>
+                </div>
+                <button type="submit" class="submit-btn">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
